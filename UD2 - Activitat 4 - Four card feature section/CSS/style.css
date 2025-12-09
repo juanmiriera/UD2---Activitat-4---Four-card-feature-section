@@ -1,0 +1,123 @@
+* {
+  margin: 0;
+  padding: 0;
+  border-collapse: collapse;
+}
+
+:root {
+
+/************************ TAMANYS ************************/
+  --mobile_width: 375px;
+  --desktop_width: 1440px;
+
+/************************ COLORS ************************/
+  /************* COLORS PRIMARIS **************/
+  --red: hsl(0, 78%, 62%);
+  --cyan: hsl(180, 62%, 55%);
+  --orange: hsl(34, 97%, 64%);
+  --blue: hsl(212, 86%, 64%);
+
+  /************* COLORS NEUTRALS **************/
+
+  --grey500: hsl(234, 12%, 34%);
+  --grey700: hsl(212, 6%, 44%);
+  --white: hsl(0, 0%, 100%);
+}
+
+/* ******************************************************************** */
+
+.poppins-thin {
+  font-family: "Poppins", sans-serif;
+  font-weight: 100;
+  font-style: normal;
+}
+
+body {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    font-family: "Poppins", sans-serif;
+    background: var(--white);
+    color: var(--grey500);
+}
+
+.primer-titulo {
+    text-align: center;
+    font-size: 23px;
+    color: var(--grey700);
+}
+
+.segundo-titulo {
+    text-align: center;
+    margin-top: 10px;
+    font-size: 24px;
+}
+
+.descripcion-titulo {
+    text-align: center;
+    font-size: 14px;
+    margin-top: 10px;
+    margin-bottom: 25px;
+    color: var(--grey700);
+}
+
+/* ******************************************************************** */
+
+.tarjetas {
+    display: grid;
+    grid-template-columns: auto;
+    gap: 25px;
+    width: 320px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.tarjeta {
+    background: var(--white);
+    padding: 25px 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 5px var(--grey500);
+    margin: auto;
+}
+
+.descripcion-tarjetas {
+    margin-top: 10px;
+}
+
+.imagen-tarjeta {
+    width: 50px;
+    margin-top: 15px;
+    margin-left: 230px;
+}
+
+.team-karma {
+    display: grid;
+    gap: 25px;
+}
+
+.supervisor {
+    border-top: 6px solid var(--cyan);
+}
+
+.team-builder {
+    border-top: 6px solid var(--red);
+}
+
+.karma {
+    border-top: 6px solid var(--orange);
+}
+
+.calculator {
+    border-top: 6px solid var(--blue);
+}
+
+/* ********************************************************************* */
+
+@media (min-width: 1000px) {
+  
+  .tarjetas {
+    grid-template-columns: auto auto auto;
+    align-items: center;
+    width: 1000px;
+  }
+}
